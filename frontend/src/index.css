@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  /* Unified LastCall – Campus Edition Palette */
+  --color-ivory: #F5F1E8;
+  --color-forest: #173F35;
+  --color-forest-hover: #102D26;
+  --color-sage: #A8BDA5;
+  --color-sage-soft: #EEF3EC;
+  --color-terracotta: #C47C5A;
+  --color-terracotta-hover: #AE6848;
+  --color-terracotta-soft: #FBF1EB;
+
+  /* Mapped neutral surface tokens */
+  --color-brand: #173F35;
+  --color-brand-hover: #102D26;
+  --color-brand-soft: #EEF3EC;
+  --color-brand-border: #C7D6C4;
+
+  --color-canvas: #F5F1E8;
+  --color-surface: #FFFFFF;
+  --color-surface-subtle: #EDE8DC;
+  --color-line: #E0D9CA;
+  --color-line-strong: #CCC3AF;
+
+  --color-ink: #142620;
+  --color-ink-secondary: #4C5F58;
+  --color-ink-muted: #72827B;
+
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: 'Plus Jakarta Sans', 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #F5F1E8;
+    color: #142620;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
